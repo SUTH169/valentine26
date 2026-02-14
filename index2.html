@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="th" class="h-full">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Love For You</title>
+
+<!-- Tailwind (ตัวที่ถูก) -->
+<script src="https://cdn.tailwindcss.com"></script>
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Pinyon+Script&display=swap" rel="stylesheet">
+
+<style>
+:root{
+--bg-gradient-start:#fff5f7;
+--bg-gradient-end:#ffe4e9;
+--text-primary:#4a3035;
+--accent-pink:#e8909c;
+--accent-red:#c94c5d;
+--surface-white:#ffffff;
+}
+
+body{
+background:linear-gradient(180deg,var(--bg-gradient-start),var(--bg-gradient-end));
+font-family:'Cormorant Garamond',serif;
+color:var(--text-primary);
+margin:0;
+}
+
+.font-script{
+font-family:'Pinyon Script',cursive;
+}
+
+.floating-heart{
+position:fixed;
+opacity:.15;
+pointer-events:none;
+animation:float 20s infinite ease-in-out;
+}
+
+@keyframes float{
+0%,100%{transform:translateY(0)}
+50%{transform:translateY(-30px)}
+}
+</style>
+</head>
+
+<body>
+
+<!-- floating hearts -->
+<div class="floating-heart text-4xl" style="left:5%;top:20%">💕</div>
+<div class="floating-heart text-3xl" style="right:8%;top:35%">💗</div>
+<div class="floating-heart text-5xl" style="left:12%;top:60%">💖</div>
+
+<!-- HERO -->
+<section class="min-h-screen flex flex-col justify-center items-center text-center px-6">
+
+<h1 class="font-script text-7xl text-pink-600 mb-6">
+To My Forever Love
+</h1>
+
+<p class="text-xl italic max-w-xl">
+ถึงคนที่ฉุดเค้าขึ้นมาจากจุดที่แย่ที่สุดในชีวิต ขอบคุณนะ ❤️
+</p>
+
+</section>
+
+<!-- MESSAGE -->
+<section class="py-24 px-6">
+<div class="max-w-3xl mx-auto bg-white rounded-3xl p-12 shadow-lg text-center">
+
+<div class="text-4xl mb-6">💌</div>
+
+<p class="text-lg italic leading-loose">
+เราเจอกันในดิส เค้าทักเธอรึเธอทักหาเค้าม่ายรู้ วันนั้นน่าจะวันเสาร์มั้ง
+เพราะเราได้โทรกันวันนั้นเลอ ตื่นมาเค้านึกว่าเธอจะหายไปแล้ว
+แต่เธอไม่หาย เค้าชอบเธอมากตอนที่เธอส่งเค้านอน 💕
+</p>
+
+</div>
+</section>
+
+<!-- TIMELINE -->
+<section class="py-24 px-6">
+<div class="max-w-3xl mx-auto space-y-10">
+
+<div class="bg-white p-6 rounded-xl shadow">
+✨ Jan 17 2026 — วันแรกที่เราเจอกัน
+</div>
+
+<div class="bg-white p-6 rounded-xl shadow">
+🌹 Jan 22 2026 — วันครบรอบ
+</div>
+
+<div class="bg-white p-6 rounded-xl shadow">
+💕 Feb 14 2026 — Valentine's Day
+</div>
+
+</div>
+</section>
+
+<!-- FINAL -->
+<section class="py-24 text-center text-white"
+style="background:linear-gradient(135deg,#e8909c,#c94c5d)">
+
+<div class="text-7xl mb-6">💝</div>
+
+<h2 class="font-script text-6xl mb-6">
+Will You Be Mine?
+</h2>
+
+<p class="max-w-xl mx-auto text-xl">
+เค้ารักเธอมากๆ อยากอยู่ด้วยกันไปนานๆนะ 💕
+</p>
+
+</section>
+
+<footer class="py-16 text-center">
+<p class="font-script text-4xl text-pink-600">
+Made with Love
+</p>
+
+<p class="opacity-60 mt-3">
+Happy Valentine's Day 2026
+</p>
+</footer>
+
+</body>
+</html>
+
